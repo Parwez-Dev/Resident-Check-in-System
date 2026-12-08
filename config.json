@@ -1,0 +1,17 @@
+{
+    "risk_categories": {
+        "high": {
+            "grace_period": 10,
+            "risk_weight": 3
+        },
+        "medium": {
+            "grace_period": 30,
+            "risk_weight": 2
+        },
+        "low": {
+            "grace_period": 60,
+            "risk_weight": 1
+        }
+    },
+    "followup_reappear_hours": 4
+}
